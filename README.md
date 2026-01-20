@@ -1,4 +1,4 @@
-# DO178_Case_Study
+# DO178_Case_Study - SHR testing
 
 Case study for using MathWorks tools on a DO-178 project.
 
